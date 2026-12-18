@@ -1538,20 +1538,20 @@ footer {
   <!-- Stats bar -->
   <div class="stats-bar">
     <div class="stat">
-      <div class="stat-num">4<span>+</span></div>
+      <div class="stat-num">8<span>+</span></div>
       <div class="stat-label">Years professional experience</div>
     </div>
     <div class="stat">
-      <div class="stat-num">20<span>+</span></div>
-      <div class="stat-label">Levels shipped in Astor</div>
+      <div class="stat-num">3</div>
+      <div class="stat-label">Projects as Lead Level Designer</div>
     </div>
     <div class="stat">
       <div class="stat-num">2</div>
-      <div class="stat-label">Published / active titles</div>
+      <div class="stat-label">Games launched</div>
     </div>
     <div class="stat">
-      <div class="stat-num">1</div>
-      <div class="stat-label">Co-development with ProbablyMonsters</div>
+      <div class="stat-num">4</div>
+      <div class="stat-label">Platforms shipped on</div>
     </div>
   </div>
 
@@ -1561,6 +1561,22 @@ footer {
       <span class="section-title">What I've Done</span>
     </div>
     <div class="projects-grid">
+
+      <!-- Card: Nekome Demo -->
+      <div class="project-card" onclick="window.location.href='nekome.html'">
+        <div class="project-card-img">
+          <img src="img/covers/nekome-cover.jpg" alt="Nekome: Nazi Hunter Demo">
+        </div>
+        <div class="project-card-body">
+          <div class="project-card-studio">C2 Game Studio · ProbablyMonsters</div>
+          <div class="project-card-name">Nekome: Nazi Hunter Demo</div>
+          <div class="project-card-role">Lead Level Designer (C2) · Stealth action</div>
+          <div class="project-card-footer">
+            <span class="badge badge-wip">Demo</span>
+            <div class="card-arrow">→</div>
+          </div>
+        </div>
+      </div>
 
       <!-- Card 1: Crimson Moon -->
       <div class="project-card" onclick="window.location.href='crimson.html'">
@@ -1572,7 +1588,7 @@ footer {
           <div class="project-card-name">Crimson Moon</div>
           <div class="project-card-role">Lead Level Designer (C2) · Souls-like RPG</div>
           <div class="project-card-footer">
-            <span class="badge badge-wip">In Development</span>
+            <span class="badge badge-published">Published 2026</span>
             <div class="card-arrow">→</div>
           </div>
         </div>
@@ -1628,7 +1644,7 @@ footer {
     <div class="about-label">About</div>
     <h1 class="about-title">Designing spaces<br>that feel alive.</h1>
     <p class="about-body">
-      I'm Mateo Mancera, a Lead Level Designer based in Bogotá, Colombia. I've spent over four years at C2 Game Studio shipping games, leading the level design of <strong style="color:var(--off-white)">Astor: Blade of the Monolith</strong> (Versus Evil / tinyBuild, 2024) across PC, PS5, Xbox and Switch, and currently working on <strong style="color:var(--off-white)">Crimson Moon</strong>, a gothic souls-like co-developed with ProbablyMonsters.
+      I'm Mateo Mancera, a Lead Level Designer based in Bogotá, Colombia. I've spent over four years at C2 Game Studio shipping games, leading the level design of <strong style="color:var(--off-white)">Astor: Blade of the Monolith</strong> (Versus Evil / tinyBuild, 2024) across PC, PS5, Xbox and Switch, and followed by <strong style="color:var(--off-white)">Crimson Moon</strong> (2026), a gothic souls-like co-developed with ProbablyMonsters, and the <strong style="color:var(--off-white)">Nekome: Nazi Hunter</strong> demo.
     </p>
     <p class="about-body">
       Videogames have been part of my life for as long as I can remember. It started with interactive CDs my mom used to put on for me, then Crash Bandicoot, Tomb Raider, Metal Slug, Harry Potter: games that felt like entire worlds. But the moment I became obsessed with understanding how they worked was the first <strong style="color:var(--off-white)">God of War</strong>. I'd replay sections just to find the triggers, trace the patrol routes, figure out how the designers had shaped my experience without me noticing.
@@ -1903,7 +1919,7 @@ const projects = {
   crimson: {
     title: 'Crimson Moon',
     genre: 'Gothic Souls-like RPG',
-    type: 'In Development',
+    type: 'Full Release',
     engine: 'Unreal Engine 5',
     tools: 'UE5 · Blueprints · Perforce',
     role: 'Lead Level Designer (C2)'
